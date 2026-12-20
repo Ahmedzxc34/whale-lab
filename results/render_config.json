@@ -1,0 +1,157 @@
+{
+  "generated_at": "2026-12-20T12:38:30.743597+00:00",
+  "golden_coins": [
+    "SUIUSDT",
+    "ARBUSDT",
+    "UNIUSDT",
+    "SEIUSDT",
+    "XRPUSDT",
+    "APTUSDT",
+    "LINKUSDT"
+  ],
+  "blacklist_coins": [
+    "AAVEUSDT",
+    "DOTUSDT",
+    "LTCUSDT"
+  ],
+  "best_utc_hours": [
+    21,
+    15,
+    4,
+    17,
+    1
+  ],
+  "trap_utc_hours": [
+    12,
+    13,
+    7,
+    9
+  ],
+  "per_coin_configs": {
+    "SUIUSDT": {
+      "be": 50,
+      "exit": "RUNNER",
+      "adx": 24.0,
+      "entry": "MARKET_CLOSE",
+      "rr": 2.2
+    },
+    "ARBUSDT": {
+      "be": 100,
+      "exit": "FULL_TP1",
+      "adx": 24.0,
+      "entry": "LIMIT_PB",
+      "rr": 1.8
+    },
+    "UNIUSDT": {
+      "be": 50,
+      "exit": "RUNNER",
+      "adx": 24.0,
+      "entry": "LIMIT_PB",
+      "rr": 2.2
+    },
+    "SEIUSDT": {
+      "be": 50,
+      "exit": "RUNNER",
+      "adx": 24.0,
+      "entry": "LIMIT_PB",
+      "rr": 1.8
+    },
+    "XRPUSDT": {
+      "be": 50,
+      "exit": "FULL_TP1",
+      "adx": 24.0,
+      "entry": "LIMIT_PB",
+      "rr": 1.8
+    },
+    "APTUSDT": {
+      "be": 75,
+      "exit": "FULL_TP1",
+      "adx": 24.0,
+      "entry": "LIMIT_PB",
+      "rr": 1.8
+    },
+    "LINKUSDT": {
+      "be": 100,
+      "exit": "FULL_TP1",
+      "adx": 20.0,
+      "entry": "LIMIT_PB",
+      "rr": 1.8
+    }
+  },
+  "top_pairs": [
+    [
+      0.944,
+      "ADAUSDT",
+      "DOGEUSDT"
+    ],
+    [
+      0.943,
+      "DOGEUSDT",
+      "SUIUSDT"
+    ],
+    [
+      0.942,
+      "ADAUSDT",
+      "SUIUSDT"
+    ],
+    [
+      0.931,
+      "DOGEUSDT",
+      "SOLUSDT"
+    ],
+    [
+      0.92,
+      "LINKUSDT",
+      "SUIUSDT"
+    ],
+    [
+      0.916,
+      "DOGEUSDT",
+      "LINKUSDT"
+    ],
+    [
+      0.915,
+      "SOLUSDT",
+      "SUIUSDT"
+    ],
+    [
+      0.914,
+      "ADAUSDT",
+      "LINKUSDT"
+    ],
+    [
+      0.899,
+      "LINKUSDT",
+      "SOLUSDT"
+    ],
+    [
+      0.899,
+      "ADAUSDT",
+      "SOLUSDT"
+    ]
+  ],
+  "monte_carlo_5pct": {
+    "runs": 50000,
+    "trades": 200,
+    "base_risk_pct": 5.0,
+    "median_usd": 7.03,
+    "p75_usd": 10.29,
+    "p90_usd": 15.15,
+    "p95_dd_pct": 60.5,
+    "ruin_pct": 0.06,
+    "hit50_pct": 0.0,
+    "hit100_pct": 0.0
+  },
+  "monte_carlo_7pct": {
+    "runs": 50000,
+    "trades": 200,
+    "base_risk_pct": 7.0,
+    "median_usd": 9.12,
+    "p75_usd": 15.63,
+    "p90_usd": 22.59,
+    "p95_dd_pct": 72.8,
+    "ruin_pct": 0.94,
+    "hit50_pct": 0.3,
+    "hit100_pct": 0.0
+  }
+}
